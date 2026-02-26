@@ -1,0 +1,17 @@
+name: receiver_app
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  mqtt_client: ^10.0.0
+  flutter_background_service: ^5.0.0
+  flutter_callkit_incoming: ^2.0.0+3
+  permission_handler: ^11.0.0
+  uuid: ^4.0.0
+  flutter_local_notifications: ^17.0.0
+
+flutter:
+  uses-material-design: true
